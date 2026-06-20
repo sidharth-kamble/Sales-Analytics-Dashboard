@@ -1,0 +1,11 @@
+Order_ID,Order_Date,Customer_Name,Product,Category,Quantity,Sales,Profit,City
+1001,2025-01-01,Amit,Laptop,Electronics,1,50000,8000,Pune
+1002,2025-01-02,Priya,Mobile,Electronics,2,40000,6000,Mumbai
+1003,2025-01-03,Rahul,Chair,Furniture,3,15000,3000,Nagpur
+1004,2025-01-04,Sneha,Table,Furniture,1,12000,2500,Pune
+1005,2025-01-05,Karan,Headphones,Electronics,4,8000,1500,Mumbai
+1006,2025-01-06,Neha,Laptop,Electronics,1,50000,9000,Pune
+1007,2025-01-07,Rohit,Chair,Furniture,2,10000,2000,Nashik
+1008,2025-01-08,Pooja,Mobile,Electronics,1,20000,3500,Mumbai
+1009,2025-01-09,Vikas,Table,Furniture,2,24000,4000,Pune
+1010,2025-01-10,Anjali,Laptop,Electronics,1,50000,8500,Nagpur
