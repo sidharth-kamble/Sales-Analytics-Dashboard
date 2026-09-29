@@ -10,7 +10,7 @@ A Python-based sales analysis project using Pandas and Matplotlib to analyze sal
 
 3. Laptop generated the highest profit.
 
-4. Pune is the top-performing city in terms of sales.
+4. Pune is the top-performing city in terms of sales .
 
 5. Furniture category contributed less revenue compared to Electronics.
 
